@@ -1,0 +1,80 @@
+.main-container{
+    display: grid;
+    align-items: stretch;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 1rem;
+    background-color: aliceblue;
+    margin-left: 10%;
+    margin-right: 10%;
+    box-sizing: border-box;
+    padding: 1rem;
+}
+
+img{
+    width: 2.5vw;
+    height: 5vh;
+    object-fit: cover;
+    float: left;
+    margin-right: 1vw;
+    border-radius: 3rem;
+    border: 2px solid black;
+}
+
+.professor-card{
+    background-color: rgb(156, 79, 228);
+    color: white;
+    border-radius: 0.5rem;
+    box-sizing: border-box;
+    padding: 1rem;
+    grid-area: 1 / 1 / 2 / 3;
+    box-shadow: 10px 10px 5px #aaaaaa;
+
+}
+
+.logistician-card{
+    background-color: white;
+    border-radius: 0.5rem;
+    box-sizing: border-box;
+    padding: 1rem;
+    grid-area: 1 / 4 / 3 / 5;
+    box-shadow: 10px 10px 5px #aaaaaa;
+}
+
+.designer-card{
+    background-color: rgb(77, 78, 94);
+    color: white;
+    border-radius: 0.5rem;
+    box-sizing: border-box;
+    padding: 1rem;
+    grid-area: 1 / 3 / 2 / 4;
+    box-shadow: 10px 10px 5px #aaaaaa;
+}
+
+.analyst-card{
+    background-color: white;
+    border-radius: 0.5rem;
+    box-sizing: border-box;
+    padding: 1rem;
+    grid-area: 2 / 1 / 3 / 2;
+    box-shadow: 10px 10px 5px #aaaaaa;
+}
+
+.it-manager-card{
+    background-color: rgb(1, 1, 70);
+    color: white;
+    border-radius: 0.5rem;
+    box-sizing: border-box;
+    padding: 1rem;
+    grid-area: 2 / 2 / 3 / 4;
+    box-shadow: 10px 10px 5px #aaaaaa;
+}
+
+.experience-question{
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.name, .title{
+    margin: 0;
+}

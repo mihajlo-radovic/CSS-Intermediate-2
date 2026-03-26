@@ -1,0 +1,115 @@
+.main-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin-left: 20%;
+    margin-right: 20%;
+}
+
+.container-sedans{
+    background-color: rgb(230, 140, 37);
+    color: white;
+    height: 60vh;
+    flex: 1 1 0px;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    padding: 3rem;
+    border-top-left-radius: 1rem;
+    border-bottom-left-radius: 1rem;
+}
+
+.sedans-header{
+    font-family: sans-serif;
+    color: white;
+    font-size: 2.5rem;
+    flex: 1 1 0px;
+    display: flex;
+    align-items: center;
+}
+
+.sedans-content{
+    font-family: sans-serif;
+    color: white;
+    flex: 1 1 0px;
+}
+
+.sedans-footer{
+    flex: 1 1 0px;
+    display: flex;
+    align-items: end;
+}
+
+.footer-information-button{
+    border: none;
+    min-width: 9rem;
+    min-height: 3rem;
+    border-radius: 2rem;
+}
+
+.container-suvs{
+    background-color: cadetblue;
+    color: white;
+    height: 60vh;
+    flex: 1 1 0px;
+    display: flex;
+    flex-direction: column;
+    padding: 3rem;
+    box-sizing: border-box;
+}
+
+.suvs-header{
+    font-family: sans-serif;
+    color: white;
+    font-size: 2.5rem;
+    flex: 1 1 0px;
+    display: flex;
+    align-items: center;
+}
+
+.suvs-content{
+    font-family: sans-serif;
+    color: white;
+    flex: 1 1 0px;
+}
+
+.suvs-footer{
+    flex: 1 1 0px;
+    display: flex;
+    align-items: end;
+}
+
+.container-luxury{
+    background-color: darkcyan;
+    color: white;
+    height: 60vh;
+    flex: 1 1 0px;
+    display: flex;
+    flex-direction: column;
+    padding: 3rem;
+    box-sizing: border-box;
+    border-top-right-radius: 1rem;
+    border-bottom-right-radius: 1rem;
+}
+
+.luxury-header{
+    font-family: sans-serif;
+    color: white;
+    font-size: 2.5rem;
+    flex: 1 1 0px;
+    display: flex;
+    align-items: center;
+}
+
+.luxury-content{
+    font-family: sans-serif;
+    color: white;
+    flex: 1 1 0px;
+}
+
+.luxury-footer{
+    flex: 1 1 0px;
+    display: flex;
+    align-items: end;
+}
